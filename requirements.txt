@@ -3,3 +3,7 @@ opencv-python-headless
 numpy
 Pillow
 streamlit-option-menu
+mediapipe
+tensorflow
+tensorflow-hub
+

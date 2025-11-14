@@ -1,0 +1,25 @@
+Timestamp,Event,Details
+2025-11-13 19:52:09,Periodic Update,Expression: Neutral
+2025-11-13 19:52:14,Periodic Update,Expression: Happy
+2025-11-13 19:52:19,Periodic Update,Expression: Happy
+2025-11-13 19:52:24,Periodic Update,Expression: Neutral
+2025-11-13 19:52:29,Periodic Update,Expression: Neutral
+2025-11-13 19:52:34,Periodic Update,Expression: Confused
+2025-11-13 19:52:39,Periodic Update,Expression: Confused
+2025-11-13 19:52:44,Periodic Update,Expression: Neutral
+2025-11-13 19:52:49,Periodic Update,Expression: Neutral
+2025-11-13 19:52:52,Gaze Away,Looked away >7s
+2025-11-13 19:52:54,Periodic Update,Expression: Neutral
+2025-11-13 19:52:59,Periodic Update,Expression: Neutral
+2025-11-13 19:53:00,Gaze Away,Looked away >7s
+2025-11-13 19:53:04,Periodic Update,Expression: Neutral
+2025-11-13 19:53:09,Periodic Update,Expression: Neutral
+2025-11-13 19:53:14,Periodic Update,Expression: Neutral
+2025-11-13 19:53:19,Periodic Update,Expression: Neutral
+2025-11-13 19:53:24,Periodic Update,Expression: Neutral
+2025-11-13 19:53:29,Periodic Update,Expression: Neutral
+2025-11-13 19:53:34,Periodic Update,Expression: Neutral
+2025-11-13 19:53:39,Periodic Update,Expression: Confident
+2025-11-13 19:53:43,Gaze Away,Looked away >7s
+2025-11-13 19:53:44,Periodic Update,Expression: Confident
+2025-11-13 19:53:45,Session Ended,User exited the program

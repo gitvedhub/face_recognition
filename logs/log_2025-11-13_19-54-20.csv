@@ -1,0 +1,5 @@
+Timestamp,Event,Details
+2025-11-13 19:54:21,Periodic Update,Expression: Neutral
+2025-11-13 19:54:51,Periodic Update,Expression: Neutral
+2025-11-13 19:54:57,Gaze Away,Looked away >7s
+2025-11-13 19:55:10,Session Ended,User exited the program

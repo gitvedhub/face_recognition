@@ -1,0 +1,47 @@
+Timestamp,Event,Details
+2025-11-13 16:50:23,Periodic Update,Expression: Neutral
+2025-11-13 16:50:28,Periodic Update,Expression: Neutral
+2025-11-13 16:50:33,Periodic Update,Expression: Neutral
+2025-11-13 16:50:38,Periodic Update,Expression: Neutral
+2025-11-13 16:50:43,Periodic Update,Expression: Confused
+2025-11-13 16:50:48,Periodic Update,Expression: Neutral
+2025-11-13 16:50:53,Periodic Update,Expression: Confused
+2025-11-13 16:50:58,Face Missing,No face detected for several seconds
+2025-11-13 16:50:58,Periodic Update,Expression: Neutral
+2025-11-13 16:51:03,Periodic Update,Expression: Surprised
+2025-11-13 16:51:08,Periodic Update,Expression: Neutral
+2025-11-13 16:51:13,Periodic Update,Expression: Neutral
+2025-11-13 16:51:18,Periodic Update,Expression: Neutral
+2025-11-13 16:51:23,Periodic Update,Expression: Neutral
+2025-11-13 16:51:28,Periodic Update,Expression: Neutral
+2025-11-13 16:51:33,Periodic Update,Expression: Neutral
+2025-11-13 16:51:38,Periodic Update,Expression: Neutral
+2025-11-13 16:51:43,Periodic Update,Expression: Neutral
+2025-11-13 16:51:48,Periodic Update,Expression: Neutral
+2025-11-13 16:51:53,Periodic Update,Expression: Neutral
+2025-11-13 16:51:58,Periodic Update,Expression: Neutral
+2025-11-13 16:52:04,Periodic Update,Expression: Neutral
+2025-11-13 16:52:09,Periodic Update,Expression: Neutral
+2025-11-13 16:52:14,Periodic Update,Expression: Neutral
+2025-11-13 16:52:19,Periodic Update,Expression: Neutral
+2025-11-13 16:52:24,Periodic Update,Expression: Neutral
+2025-11-13 16:52:29,Periodic Update,Expression: Neutral
+2025-11-13 16:52:34,Periodic Update,Expression: Neutral
+2025-11-13 16:52:39,Periodic Update,Expression: Neutral
+2025-11-13 16:52:44,Periodic Update,Expression: Neutral
+2025-11-13 16:52:49,Periodic Update,Expression: Neutral
+2025-11-13 16:52:54,Periodic Update,Expression: Neutral
+2025-11-13 16:52:59,Periodic Update,Expression: Neutral
+2025-11-13 16:53:04,Periodic Update,Expression: Neutral
+2025-11-13 16:53:09,Periodic Update,Expression: Neutral
+2025-11-13 16:53:14,Periodic Update,Expression: Neutral
+2025-11-13 16:53:15,Gaze Away,Looked away >7s
+2025-11-13 16:53:19,Periodic Update,Expression: Neutral
+2025-11-13 16:53:24,Periodic Update,Expression: Neutral
+2025-11-13 16:53:29,Periodic Update,Expression: Neutral
+2025-11-13 16:53:34,Periodic Update,Expression: Neutral
+2025-11-13 16:53:39,Periodic Update,Expression: Neutral
+2025-11-13 16:53:41,Gaze Away,Looked away >7s
+2025-11-13 16:53:44,Periodic Update,Expression: Neutral
+2025-11-13 16:53:49,Periodic Update,Expression: Neutral
+2025-11-13 16:53:54,Session Ended,User exited the program
